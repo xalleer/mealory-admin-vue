@@ -1,0 +1,213 @@
+@import "tailwindcss";
+@import "./styles/theme.css";
+
+/* PrimeIcons fallback - тимчасове рішення */
+.pi:before {
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+}
+
+.pi-home:before { content: "🏠"; }
+.pi-book:before { content: "📚"; }
+.pi-list:before { content: "📋"; }
+.pi-shopping-cart:before { content: "🛒"; }
+.pi-chart-bar:before { content: "📊"; }
+.pi-user:before { content: "👤"; }
+.pi-cog:before { content: "⚙️"; }
+.pi-bolt:before { content: "⚡"; }
+.pi-search:before { content: "🔍"; }
+.pi-bell:before { content: "🔔"; }
+.pi-envelope:before { content: "✉️"; }
+.pi-chevron-down:before { content: "▼"; }
+.pi-plus:before { content: "➕"; }
+.pi-arrow-up:before { content: "↑"; }
+.pi-arrow-down:before { content: "↓"; }
+.pi-users:before { content: "👥"; }
+.pi-pencil:before { content: "✏️"; }
+.pi-check-circle:before { content: "✅"; }
+.pi-user-plus:before { content: "👤+"; }
+.pi-plus-circle:before { content: "⊕"; }
+.pi-calendar:before { content: "📅"; }
+.pi-shopping-bag:before { content: "🛍️"; }
+.pi-chart-line:before { content: "📈"; }
+.pi-question-circle:before { content: "❓"; }
+.pi-shield:before { content: "🛡️"; }
+.pi-file-text:before { content: "📄"; }
+.pi-box:before { content: "📦"; }
+.pi-ticket:before { content: "🎟️"; }
+.pi-times:before { content: "✕"; }
+.pi-download:before { content: "⬇️"; }
+.pi-refresh:before { content: "🔄"; }
+.pi-spinner:before { content: "⟳"; }
+.pi-exclamation-circle:before { content: "⚠️"; }
+.pi-inbox:before { content: "📥"; }
+.pi-chevron-left:before { content: "◀"; }
+.pi-chevron-right:before { content: "▶"; }
+.pi-trash:before { content: "🗑️"; }
+.pi-times-circle:before { content: "❌"; }
+.pi-user-check:before { content: "✅👤"; }
+.pi-tag:before { content: "🏷️"; }
+.pi-star:before { content: "⭐"; }
+.pi-upload:before { content: "⬆️"; }
+
+.p-menu {
+    background: transparent !important;
+    border: none !important;
+}
+
+.p-menu-item-label {
+    color: var(--text-primary) !important;
+}
+
+.p-menu-item:hover {
+    color: #fff !important;
+    background: var(--bg-secondary) !important;
+}
+
+.p-button {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.p-button-primary {
+    background: var(--primary-600);
+    border-color: var(--primary-600);
+}
+
+.p-button-primary:hover {
+    background: var(--primary-700);
+    border-color: var(--primary-700);
+}
+
+.p-inputtext {
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    padding: 0.625rem 0.875rem;
+    transition: all 0.2s ease;
+}
+
+.p-inputtext:focus {
+    border-color: var(--primary-500);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.p-card {
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+}
+
+.p-card-body {
+    padding: 1.5rem;
+}
+
+.p-datatable {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.p-datatable-header {
+    background: var(--bg-card);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.p-datatable-thead > tr > th {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    font-weight: 600;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.p-datatable-tbody > tr {
+    transition: all 0.2s ease;
+}
+
+.p-datatable-tbody > tr:hover {
+    background: var(--bg-secondary);
+}
+
+.card {
+    background: var(--bg-card);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+    transition: all 0.2s ease;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.stat-card {
+    background: var(--bg-card);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn {
+    padding: 0.625rem 1.25rem;
+    border-radius: 8px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 0.875rem;
+}
+
+.btn-primary {
+    background: var(--primary-600);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--primary-700);
+}
+
+.btn-secondary {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+}
+
+.btn-secondary:hover {
+    background: var(--border-color);
+}
+
+.badge-success {
+    background: var(--success-color);
+    color: white;
+    padding: 0.25rem 0.625rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.badge-warning {
+    background: var(--warning-color);
+    color: white;
+    padding: 0.25rem 0.625rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.badge-error {
+    background: var(--error-color);
+    color: white;
+    padding: 0.25rem 0.625rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
